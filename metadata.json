@@ -1,0 +1,5 @@
+{
+  "name": "AlphaNum Kiosk",
+  "description": "An interactive learning tool for exploring alphabets and numbers with full-screen focus and scrolling text features.",
+  "requestFramePermissions": []
+}
